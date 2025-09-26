@@ -1,1 +1,3 @@
-Welcome to the metakb wiki!
+# Architecture decision records
+
+* [Repository pattern refactor](https://github.com/cancervariants/metakb/wiki/Architecture-decision:-repository-refactor)
